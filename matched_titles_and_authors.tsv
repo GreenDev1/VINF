@@ -1,0 +1,22 @@
+Title (Dataset 1)	Author (Dataset 1)	Matched Title (Dataset 2)	Matched Author (Dataset 2)	Title Similarity	Author Similarity
+annunciation	antonello da messina	Annunciation	Antonello da Messina	91.66666666666666	90.0
+crucifixion	antonello da messina	Crucifixion	Antonello da Messina	90.9090909090909	90.0
+crucifixion	antonello da messina	Crucifixion	Antonello da Messina	90.9090909090909	90.0
+portrait of a young man	antonello da messina	Portrait of a young Woman	Antonello da Messina	91.66666666666666	90.0
+portrait of a young man	antonello da messina	Portrait of a young Woman	Antonello da Messina	91.66666666666666	90.0
+self portrait	antonello da messina	Self portrait	Antonello da Messina	92.3076923076923	90.0
+adoration of the shepherds	caravaggio	Adoration of the Shepherds	Caravaggio	92.3076923076923	90.0
+annunciation	caravaggio	Annunciation	Caravaggio	91.66666666666666	90.0
+christ at the column	caravaggio	Christ at the Column	Caravaggio	90.0	90.0
+david with the head of goliath	caravaggio	David with the Head of Goliath	Caravaggio	90.0	90.0
+flagellation of christ	caravaggio	Flagellation of Christ	Caravaggio	90.9090909090909	90.0
+christ on the cross	rogier van der weyden	Christ on the cross	Rogier van der Weyden	94.73684210526316	90.47619047619048
+crucifixion	rogier van der weyden	Crucifixion	Rogier van der Weyden	90.9090909090909	90.47619047619048
+deposition	rogier van der weyden	Deposition	Rogier van der Weyden	90.0	90.47619047619048
+lamentation of christ	rogier van der weyden	Lamentation of Christ	Rogier van der Weyden	90.47619047619048	90.47619047619048
+lamentation	rogier van der weyden	Lamentation	Rogier van der Weyden	90.9090909090909	90.47619047619048
+lamentation	rogier van der weyden	Lamentation	Rogier van der Weyden	90.9090909090909	90.47619047619048
+lamentation	rogier van der weyden	Lamentation	Rogier van der Weyden	90.9090909090909	90.47619047619048
+lamentation	rogier van der weyden	Lamentation	Rogier van der Weyden	90.9090909090909	90.47619047619048
+portrait of a young man	rogier van der weyden	Portrait of a young Woman	Rogier van der Weyden	91.66666666666666	90.47619047619048
+portrait of a young woman	rogier van der weyden	Portrait of a young Woman	Rogier van der Weyden	92.0	90.47619047619048
